@@ -1,0 +1,52 @@
+# Anonymous retrieval verification (unauthenticated GitHub API, fetched on delivery day)
+
+## GET /repos/Michaelyi07/sai-proposal-export-guard (no credentials, direct connection)
+{
+  "id": 1495150867,
+  "node_id": "R_kgDOWR4xEw",
+  "name": "sai-proposal-export-guard",
+  "full_name": "Michaelyi07/sai-proposal-export-guard",
+  "private": false,
+  "owner": {
+    "login": "Michaelyi07",
+    "id": 311946061,
+    "node_id": "U_kgDOEpfrTQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/311946061?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/Michaelyi07",
+    "html_url": "https://github.com/Michaelyi07",
+    "followers_url": "https://api.github.com/users/Michaelyi07/followers",
+    "following_url": "https://api.github.com/users/Michaelyi07/following{/other_user}",
+    "gists_url": "https://api.github.com/users/Michaelyi07/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/Michaelyi07/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/Michaelyi07/subscriptions",
+    "organizations_url": "https://api.github.com/users/Michaelyi07/orgs",
+    "repos_url": "https://api.github.com/users/Michaelyi07/repos",
+    "events_url": "https://api.github.com/users/Michaelyi07/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/Michaelyi07/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "html_url": "https://github.com/Michaelyi07/sai-proposal-export-guard",
+  "description": "delivery of the SAI proposal export module",
+  "fork": false,
+  "url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard",
+  "forks_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/forks",
+  "keys_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/keys{/key_id}",
+  "collaborators_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/collaborators{/collaborator}",
+  "teams_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/teams",
+  "hooks_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/hooks",
+  "issue_events_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/issues/events{/number}",
+  "events_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/events",
+  "assignees_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/assignees{/user}",
+  "branches_url": "https://api.github.com/repos/Michaelyi07/sai-proposal-export-guard/branches{/branch}",
+
+## GET /repos/.../contents/app/modules/sai/service.ts (no credentials)
+name: service.py
+size: 5288
+path: app/modules/sai/service.py
+
+## HEAD commit on main
+sha: 561c9e4aadcf7536b0342c7336270b5ae291fe8a
+message: SAI proposal export: review gate, pre-export checklist with reason codes, amount
