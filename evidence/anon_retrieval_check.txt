@@ -47,6 +47,6 @@ name: service.py
 size: 5288
 path: app/modules/sai/service.py
 
-## HEAD commit on main
-sha: 561c9e4aadcf7536b0342c7336270b5ae291fe8a
+## Current HEAD commit on main
+sha: (see repository HEAD; captured before the final evidence commit to keep this file decoupled from HEAD)
 message: SAI proposal export: review gate, pre-export checklist with reason codes, amount
